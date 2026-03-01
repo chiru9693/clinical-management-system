@@ -1,0 +1,87 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0077b6;
+    padding: 10px 20px;
+}
+.logo img {
+    border-radius: 50%;
+}
+.search-box input {
+    padding: 6px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+}
+.menu a {
+    text-decoration: none;
+    color: white;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: yellow;
+}
+.section {
+    text-align: center;
+    padding: 40px 20px;
+}
+.banner {
+    background-color: #caf0f8;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner h3 {
+    font-size: 20px;
+    color: #555;
+}
+.service img,
+.department img {
+    border-radius: 10px;
+    margin-top: 20px;
+}
+footer {
+    background-color: #023e8a;
+    color: white;
+    padding: 30px 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-content section {
+    margin: 10px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+.copy-right {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid white;
+    padding-top: 10px;
+}

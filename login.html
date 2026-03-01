@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="main">
+    <h1>cc Hospital</h1>
+
+    <div class="login">
+        <h2>Login Page</h2>
+
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter your Username"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter your Password"><br><br>
+
+        
+        <button onclick="loginSuccess()">Login</button><br><br>
+
+        <h4>New to cc?
+            <a href="signup.html">
+                <button type="button">Signup</button>
+            </a>
+        </h4>
+    </div>
+</div>
+
+<footer>
+    <div class="section">
+        <section class="contact">
+            <h4>Contact Us:</h4>
+            <p>Email: ✉️ support@CC.com</p>
+            <p>Phone: 📞 +91 6302726063</p>
+        </section>
+
+        <section class="copy">
+            <p>© 2026 CC Hospital. All Rights Reserved.</p>
+        </section>
+    </div>
+</footer>
+
+<script>
+function loginSuccess() {
+
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if(username === "chiruchiru24939@gmail.com" && password === "chiru@24939") {
+        alert("Login Successful!");
+        window.location.href = "home.html";   
+    } else {
+        alert("Please enter Username and Password!");
+    }
+
+}
+</script>
+
+</body>
+</html>
